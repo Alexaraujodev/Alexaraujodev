@@ -1,90 +1,87 @@
 <!--
-  Alex Araujo — GitHub Profile README (Junior Developer Edition)
-  Foco: autenticidade, clareza, aprendizado contínuo, Python, FastAPI e projetos práticos.
--->
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Alexaraujodev/Alexaraujodev/main/assets/nexlar-github-banner.png" alt="Alex Araujo — Python Developer Júnior" width="100%" />
-</div>
-
-<br />
-
-<div align="center">
+Alex Araujo — GitHub Profile README
+  Foco: Java, Spring Boot, APIs REST, PostgreSQL e transição de Telecom para Desenvolvimento.
+--> <div align="center">
+  <img src="https://raw.githubusercontent.com/Alexaraujodev/Alexaraujodev/main/assets/nexlar-github-banner.png" alt="Alex Araujo — Desenvolvedor Java Júnior" width="100%" />
+</div>   
+ <div align="center">
   <h1>Alex Araujo</h1>
-  <p><strong>Desenvolvedor Python Júnior · FastAPI · Estudante de ADS · Transição de Telecom para Desenvolvimento</strong></p>
-  <p>Estudando Análise e Desenvolvimento de Sistemas, criando projetos práticos em Python e buscando minha primeira oportunidade na área de tecnologia.</p>
+  <p><strong>Desenvolvedor Java Júnior · Spring Boot · APIs REST · Estudante de ADS · Transição de Telecom para Desenvolvimento</strong></p>
+  <p>Estudando Análise e Desenvolvimento de Sistemas, criando projetos práticos e buscando minha primeira oportunidade como desenvolvedor Java.</p>
 
-  <a href="https://github.com/Alexaraujodev"><img src="https://img.shields.io/badge/GitHub-Alexaraujodev-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/alex-araujo-056818349"><img src="https://img.shields.io/badge/LinkedIn-Alex_Araujo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:alexaraujo.dp@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Alexaraujodev"><img src="https://img.shields.io/badge/GitHub-Alexaraujodev-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a><a href="https://www.linkedin.com/in/alex-araujo-056818349"><img src="https://img.shields.io/badge/LinkedIn-Alex_Araujo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a><a href="mailto:alexaraujo.dp@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
 </div>
 
-<br />
 
-> **SOBRE MIM**
->
-> "Acredito que programar não é apenas escrever código. É entender um problema, pensar em uma solução e transformar essa ideia em algo que possa ser utilizado de verdade."
+> **SOBRE MIM**"Acredito que desenvolver software é entender um problema, pensar em uma solução e transformar essa ideia em algo útil para as pessoas."
 
-## Olá! 👋
+## Olá!
 
-Meu nome é **Alex Araujo**. Sou estudante de **Análise e Desenvolvimento de Sistemas** na Estácio (com conclusão prevista para junho de 2027) e atuo na área de suporte técnico e operações de telecom (redes FTTH, SmartOLT e atendimento especializado). 
+Meu nome é **Alex Araujo**. Sou estudante de **Análise e Desenvolvimento de Sistemas** na Estácio, com conclusão prevista para junho de 2027, e estou em transição de carreira da área de Telecom para o desenvolvimento de software.
 
-Estou em transição de carreira para o desenvolvimento de software, unindo minha vivência prática com infraestrutura, diagnóstico de falhas e atendimento ao cliente à construção de aplicações web modernas em **Python, FastAPI e React**.
+Minha experiência com suporte técnico e infraestrutura de redes contribuiu para o desenvolvimento do meu raciocínio analítico, da investigação de falhas e da resolução de problemas. Atualmente, estou direcionando meus estudos para o desenvolvimento backend com **Java e Spring Boot**, trabalhando com APIs REST, PostgreSQL e Git/GitHub.
 
 ## 🛠️ Minha stack de estudos e projetos
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,javascript,typescript,react,html,css,git,github,sqlite,docker&perline=11" alt="Python, FastAPI, JavaScript, TypeScript, React, HTML, CSS, Git, GitHub, SQLite e Docker" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-APIs_REST-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/LangChain-Início_em_IA-1C3C3C?style=flat-square" alt="LangChain" />
+<img src="https://skillicons.dev/icons?i=java,spring,postgresql,mysql,git,github,js,ts,react,docker,linux&perline=11" alt="Java, Spring Boot, PostgreSQL, MySQL, Git, GitHub, JavaScript, TypeScript, React, Docker e Linux" />
+</div>   
+ <div align="center">
+  <img src="https://img.shields.io/badge/Java-Em_aprendizado-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-Em_formação-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/REST-APIs-2C6EAA?style=flat-square" alt="APIs REST" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Banco_de_dados-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </div>
 
 ## 🚀 Projetos em destaque
 
-### 1. [Nexlar AI Core](https://github.com/Alexaraujodev/nexlar-ai-core)
-* **O que é**: Uma aplicação backend em **Python e FastAPI** focada em inteligência artificial generativa, utilizando **LangChain e RAG (Retrieval-Augmented Generation)** para responder perguntas técnicas com base em documentação.
-* **Tecnologias**: Python, FastAPI, LangChain, FAISS, OpenAI API.
+### 1. [Lumier CRM](https://github.com/Alexaraujodev/multi-saas)
 
-### 2. [Nexlar API Observatory](https://github.com/Alexaraujodev/nexlar-api-dashboard)
-* **O que é**: Um dashboard web moderno desenvolvido em **React, TypeScript e Tailwind CSS**, integrado com gráficos em Recharts e rotas de telemetria simulada para acompanhar requisições, latência e status de endpoints.
-* **Tecnologias**: React, TypeScript, Tailwind CSS, Recharts, Wouter.
+- **O que é**: Um SaaS multi-tenant de atendimento e automação, com gestão de clientes, planos, integrações e conversas via WhatsApp.
+
+- **Tecnologias**: Next.js, TypeScript, NestJS, Prisma, PostgreSQL, n8n e Evolution API.
+
+### 2. [Novante](https://github.com/Alexaraujodev/Novante)
+
+- **O que é**: Uma plataforma web para cotações, negociações, pagamentos e rastreamento, com autenticação, perfis de acesso e rotinas automatizadas.
+
+- **Tecnologias**: PHP, MySQL/MariaDB, PDO e integrações externas.
 
 <a href="https://github.com/Alexaraujodev?tab=repositories"><strong>Ver todos os repositórios →</strong></a>
 
 ## 📚 Formação Acadêmica
 
-* **Análise e Desenvolvimento de Sistemas**
-  Centro Universitário Estácio de Sá
-  *Previsão de conclusão: junho/2027*
+- **Análise e Desenvolvimento de Sistemas**Centro Universitário Estácio de Sá*Previsão de conclusão: junho/2027*
 
 ## 🎯 O que estou estudando agora
 
-* Aprofundando conceitos de lógica de programação, estruturas de dados e algoritmos em Python.
-* Aprendendo a estruturar APIs REST escaláveis e seguras utilizando **FastAPI**.
-* Praticando versionamento de código com **Git e GitHub**.
-* Desenvolvendo interfaces web limpas e funcionais com React e Tailwind.
+- Fundamentos da linguagem Java e programação orientada a objetos.
+
+- Desenvolvimento de APIs REST com Spring Boot.
+
+- Integração de aplicações Java com PostgreSQL.
+
+- Versionamento e colaboração utilizando Git e GitHub.
+
+- Testes automatizados com JUnit e Mockito.
+
+- Conceitos de Docker e Linux para execução e publicação de aplicações.
 
 ## 📫 Vamos conversar?
 
-Estou em busca da minha primeira oportunidade como **Desenvolvedor Python Júnior**, suporte técnico de TI ou áreas relacionadas a desenvolvimento backend. Se você tem uma vaga, quer trocar ideia sobre projetos ou dar feedbacks sobre o meu código, entre em contato!
+Estou em busca da minha primeira oportunidade como **Desenvolvedor Java Júnior**. Quero aplicar meus conhecimentos, aprender com profissionais experientes e contribuir com dedicação na construção de soluções de software.
+
+Se você tem uma oportunidade, quer trocar ideias sobre projetos ou dar feedback sobre meu código, entre em contato!
 
 <div align="center">
-  <a href="mailto:alexaraujo.dp@gmail.com">alexaraujo.dp@gmail.com</a> ·
+<a href="mailto:alexaraujo.dp@gmail.com">alexaraujo.dp@gmail.com</a> ·
   <a href="https://www.linkedin.com/in/alex-araujo-056818349">LinkedIn</a> ·
   <a href="https://github.com/Alexaraujodev">GitHub</a>
-</div>
+</div>   
+ <div align="center">
+  <img src="https://raw.githubusercontent.com/Alexaraujodev/Alexaraujodev/main/assets/nexlar-github-mark.png" alt="Alex Araujo mark" width="40" />
+    
 
-<br />
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Alexaraujodev/Alexaraujodev/main/assets/nexlar-github-mark.png" alt="Nexlar.Tech mark" width="40" />
-  <br />
   <sub>Construindo o futuro um commit por vez.</sub>
 </div>
